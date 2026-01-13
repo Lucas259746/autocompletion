@@ -1,0 +1,27 @@
+#suggestions {
+    list-style: none;
+    background: white;
+    position: absolute;
+    width: 300px;
+    padding: 0;
+}
+
+#suggestions li {
+    padding: 8px;
+    border-bottom: 1px solid #ddd;
+}
+
+.separator {
+    text-align: center;
+    color: gray;
+}
+.no-result {
+    padding: 8px;
+    color: #999;
+    text-align: center;
+    font-style: italic;
+}
+header input, header select, header button {
+    padding: 8px;
+    margin-right: 5px;
+}
